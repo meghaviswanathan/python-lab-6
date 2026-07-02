@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="Hospital Management Dashboard", layout="wide")
 
-st.title("🏥 Hospital Management Dashboard")
+st.title("Hospital Management Dashboard")
 
 df = pd.read_csv("hospital_data.csv")
 
