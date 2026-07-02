@@ -1,0 +1,51 @@
+Patient_ID,Patient_Name,Age,Gender,Disease,Doctor,Department,Admission_Date,Days_Admitted,Bill_Amount
+P001,Aarav,21,Female,Pneumonia,Dr. Reddy,Pulmonology,2026-02-20,6,36726
+P002,Priya,53,Male,Pneumonia,Dr. Khan,Pulmonology,2026-04-03,5,43551
+P003,Rahul,18,Male,Migraine,Dr. Singh,Neurology,2026-06-15,1,15444
+P004,Ananya,55,Male,Hypertension,Dr. Patel,Cardiology,2026-04-19,9,41015
+P005,Vikram,79,Female,Heart Disease,Dr. Patel,Cardiology,2026-06-20,9,14553
+P006,Sneha,74,Female,Migraine,Dr. Singh,Neurology,2026-02-02,1,9101
+P007,Karan,49,Female,COVID-19,Dr. Das,Infectious Diseases,2026-06-28,1,39838
+P008,Meera,62,Male,Fever,Dr. Mehta,General Medicine,2026-05-24,9,46942
+P009,Rohan,44,Female,Diabetes,Dr. Mehta,General Medicine,2026-06-01,7,4930
+P010,Divya,43,Male,Asthma,Dr. Reddy,Pulmonology,2026-05-26,3,23093
+P011,Arjun,49,Female,Asthma,Dr. Reddy,Pulmonology,2026-05-09,2,16311
+P012,Neha,58,Male,Heart Disease,Dr. Patel,Cardiology,2026-01-08,10,25577
+P013,Aditya,50,Female,Hypertension,Dr. Rao,Cardiology,2026-02-22,6,4035
+P014,Pooja,60,Female,Pneumonia,Dr. Reddy,Pulmonology,2026-06-07,8,48874
+P015,Nikhil,45,Female,Fracture,Dr. Gupta,Orthopedics,2026-01-27,10,12425
+P016,Kavya,73,Male,Hypertension,Dr. Rao,Cardiology,2026-06-16,3,49041
+P017,Varun,30,Female,Kidney Stone,Dr. Menon,Urology,2026-05-11,10,25947
+P018,Ishita,30,Male,Heart Disease,Dr. Patel,Cardiology,2026-03-02,6,18420
+P019,Manoj,22,Male,Fracture,Dr. Verma,Orthopedics,2026-05-22,3,14266
+P020,Aisha,62,Female,Fracture,Dr. Verma,Orthopedics,2026-01-18,4,46741
+P021,Krishna,24,Female,Pneumonia,Dr. Khan,Pulmonology,2026-04-02,7,40485
+P022,Sanjana,73,Male,COVID-19,Dr. Das,Infectious Diseases,2026-04-04,1,16884
+P023,Riya,29,Female,Diabetes,Dr. Mehta,General Medicine,2026-01-12,6,14532
+P024,Akash,57,Male,Diabetes,Dr. Sharma,General Medicine,2026-06-22,7,20084
+P025,Deepa,79,Male,Hypertension,Dr. Rao,Cardiology,2026-01-07,8,30123
+P026,Harsh,18,Female,Asthma,Dr. Reddy,Pulmonology,2026-05-16,3,18292
+P027,Nisha,36,Female,Asthma,Dr. Reddy,Pulmonology,2026-04-26,9,15753
+P028,Yash,66,Female,Fracture,Dr. Verma,Orthopedics,2026-01-11,7,24494
+P029,Simran,52,Male,Fever,Dr. Mehta,General Medicine,2026-04-19,1,47064
+P030,Amit,78,Male,Fracture,Dr. Gupta,Orthopedics,2026-03-27,5,20119
+P031,Tanvi,61,Male,Diabetes,Dr. Mehta,General Medicine,2026-02-14,1,7038
+P032,Siddharth,57,Male,Pneumonia,Dr. Khan,Pulmonology,2026-06-18,3,33667
+P033,Ritu,40,Male,Fever,Dr. Mehta,General Medicine,2026-05-02,7,17010
+P034,Abhishek,38,Male,Migraine,Dr. Singh,Neurology,2026-05-17,10,7844
+P035,Lavanya,68,Female,Pneumonia,Dr. Reddy,Pulmonology,2026-01-13,8,43534
+P036,Om,54,Male,Fracture,Dr. Verma,Orthopedics,2026-03-18,5,41340
+P037,Ankit,60,Female,Fever,Dr. Sharma,General Medicine,2026-06-03,4,39282
+P038,Bhavna,52,Female,Migraine,Dr. Singh,Neurology,2026-04-08,10,48259
+P039,Dev,68,Female,Asthma,Dr. Khan,Pulmonology,2026-02-15,9,26306
+P040,Shreya,71,Female,Heart Disease,Dr. Rao,Cardiology,2026-03-03,5,41184
+P041,Aryan,57,Male,Diabetes,Dr. Mehta,General Medicine,2026-02-10,5,41275
+P042,Keerthi,64,Female,Kidney Stone,Dr. Menon,Urology,2026-04-03,10,6140
+P043,Rakesh,65,Female,COVID-19,Dr. Das,Infectious Diseases,2026-05-15,2,45685
+P044,Madhavi,65,Male,Heart Disease,Dr. Rao,Cardiology,2026-06-24,9,33490
+P045,Suraj,58,Male,Heart Disease,Dr. Rao,Cardiology,2026-03-11,6,38700
+P046,Payal,67,Female,Migraine,Dr. Nair,Neurology,2026-03-01,9,32834
+P047,Nitin,25,Male,Asthma,Dr. Reddy,Pulmonology,2026-05-15,3,36716
+P048,Sonia,56,Male,Pneumonia,Dr. Khan,Pulmonology,2026-05-19,8,46615
+P049,Ravi,68,Female,Hypertension,Dr. Rao,Cardiology,2026-05-07,3,41966
+P050,Muskan,41,Female,Heart Disease,Dr. Patel,Cardiology,2026-01-16,3,44182
